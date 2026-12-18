@@ -3146,7 +3146,7 @@
     {
       "from": "Avengers_Endgame_2019",
       "to": "WandaVision_2021_S1E08",
-      "label": "Wanda returns from the Snap; her life after the battle leads to Westview"
+      "label": "Wanda returns from the Snap; her grief over Vision’s death in Wakanda leads to Westview."
     },
     {
       "from": "Avengers_Endgame_2019",
@@ -3667,11 +3667,6 @@
       "from": "Spider_Man_2002",
       "to": "Spider_Man_No_Way_Home_2021",
       "label": "Norman Osborn returns, and his death by his own glider is explicitly recalled"
-    },
-    {
-      "from": "Avengers_Infinity_War_2018",
-      "to": "WandaVision_2021_S1E08",
-      "label": "Vision’s death in Wakanda is the loss Wanda confronts at Westview"
     },
     {
       "from": "Spider_Man_1967_S1E19",
