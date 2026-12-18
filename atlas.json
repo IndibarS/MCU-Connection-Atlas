@@ -4421,7 +4421,7 @@
     {
       "from": "Spider_Man_Brand_New_Day_2026",
       "to": "Avengers_Doomsday_2026",
-      "label": "The re-release credits scene has Strange warn Wong about the incursions and a force pursuing people who could stop them."
+      "label": "The main MCU’s Peter Parker and Bruce Banner are seen again; the rerelease credits also set up Strange and Wong’s incursion thread."
     },
     {
       "from": "Avengers_Endgame_2019",
@@ -4471,7 +4471,7 @@
     {
       "from": "Deadpool_3_2024",
       "to": "Avengers_Doomsday_2026",
-      "label": "Channing Tatum returns as Gambit after his appearance in the Void."
+      "label": "Deadpool and Wolverine return in the opening crossover; Channing Tatum also returns as Gambit."
     },
     {
       "from": "Doctor_Strange_Multiverse_of_Madness_2022",
@@ -4487,6 +4487,16 @@
       "from": "Avengers_Doomsday_2026",
       "to": "Avengers_Secret_Wars_2027",
       "label": "Doom’s story continues in the announced sequel."
+    },
+    {
+      "from": "Spider_Man_No_Way_Home_2021",
+      "to": "Avengers_Doomsday_2026",
+      "label": "Tobey Maguire’s Peter Parker returns in the opening crossover."
+    },
+    {
+      "from": "The_Marvels_2023",
+      "to": "Avengers_Doomsday_2026",
+      "label": "Monica Rambeau and Carol Danvers return; Monica’s trip into another universe provides context."
     }
   ],
   "posters": {
